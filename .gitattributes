@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+CODE binary
+*.patch binary
+
+*.py text eol=lf
+*.md text eol=lf
+*.tsv text eol=lf
+*.txt text eol=lf

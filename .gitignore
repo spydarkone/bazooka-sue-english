@@ -1,0 +1,22 @@
+# Rebuild inputs / intermediates.
+# The original German CODE must never be committed.
+build/CODE*
+build/*.patched
+build/*.new
+
+# Game installs, saves and local config
+game/
+*.SAV
+*.sav
+SUE.CFG
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Local packages and OS junk
+dist/
+*.zip
+.DS_Store
+Thumbs.db
